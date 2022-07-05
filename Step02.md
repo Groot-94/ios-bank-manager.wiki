@@ -16,4 +16,4 @@ work를 넘어 모든 타입에 해당하는 공통적인 프로퍼티나 메서
 - Queue의 활용
 - 타입 추상화 및 일반화
 ### STEP 2 Reviews And Update
-(PRlink)[https://github.com/yagom-academy/ios-bank-manager/pull/192]
+[PRlink](https://github.com/yagom-academy/ios-bank-manager/pull/192)
