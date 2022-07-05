@@ -19,21 +19,19 @@
 ### STEP 1 Debugging
 #### Command Line Tool에서 Unit Test를 위해서 `@testable import` 을 사용할 때 모듈을 찾지 못하는 문제가 발생.
 
-![](https://i.imgur.com/0KmmZb2.png)
-
+<image src = "https://i.imgur.com/0KmmZb2.png" width="500" height="100">   
+          
 - 문제 해결을 위한 시도 
     - Unit Testing Bundle을 사용해서 직접 프로젝트 target을 추가했다.
-    ![](https://i.imgur.com/6B7tJpG.png)
+    <image src = "https://i.imgur.com/6B7tJpG.png" width="500" height="300"> 
     - Scheme도 직접 추가하는 방법을 사용.
-    1. 
-    ![](https://i.imgur.com/fZ3vgDw.png)
-    2.
-    ![](https://i.imgur.com/uDCXPub.png)
+    1. <image src = "https://i.imgur.com/fZ3vgDw.png" width="500" height="400">
+    2. <image src = "https://i.imgur.com/uDCXPub.png" width="600" height="400">
+        
     - 마지막으로 테스트에 사용되는 클래스의 target Target Membership을 추가했다.
-    ![](https://i.imgur.com/9b9xxIp.png)
+    <image src = "https://i.imgur.com/9b9xxIp.png" width="500" height="700">
 - 테스트 파일에서 `@testable import`를 사용하지 않아도 문제가 일어나지 않았다.
-![](https://i.imgur.com/kFp6l0O.png)
-
+<image src = "https://i.imgur.com/kFp6l0O.png" width="500" height="500">
 [참고 페이지](https://jwonylee.tistory.com/entry/XCode-Swift-Command-Line-Tool-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%95%98%EA%B8%B0)
 ### STEP 1 Concepts
 - Doubly Linked List
