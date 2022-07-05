@@ -50,7 +50,7 @@ struct ConsolManager {
 }
 ```
 
-<image src = "https://i.imgur.com/K8wBUhS.png" width="180" height="700"> 
+<img src = "https://i.imgur.com/K8wBUhS.png" width="180" height="700"> 
 
 ### STEP 3 Answers
 
@@ -58,7 +58,7 @@ struct ConsolManager {
 #### 비동기 처리 시 모든 업무시작이 출력된 후 업무완료가 출력되는 문제  
 |문제가 발생한 출력|정상 출력|
 |:---:|:---:|
-|<image src = "https://i.imgur.com/ZJf3rBZ.png" width="200" height="500">    |    <image src = "https://i.imgur.com/UthR4c6.png" width="200" height="500">|
+|<img src = "https://i.imgur.com/ZJf3rBZ.png" width="200" height="500">    |    <img src = "https://i.imgur.com/UthR4c6.png" width="200" height="500">|
     
 - 원인 분석
      - 스레드의 수를 제어하지 않고 실행했기 때문에, work 함수를 workQueue에 넣어주는 만큼 스레드가 할당된다. 그러므로 모든 업무를 시작하는 시점이 거의 동일하게 진행된다는 점을 발견.
