@@ -53,7 +53,14 @@ struct ConsolManager {
 <img src = "https://i.imgur.com/K8wBUhS.png" width="180" height="700"> 
 
 ### STEP 3 Answers
-
+#### notify() 사용 시 DispatchGroup에 등록한 작업들이 끝나기를 기다리지 않고 다음 코드를 실행하는 문제가 있어 고민을 했습니다.
+요 부분에 대한 저의 의견을 말씀드리겠습니다..!
+우선 디스패치 그룹을 사용하려면 디스패치큐들이 해당 그룹에 enter가 되야하고 작업이 비동기적으로 처리된 후 leave를 통해서 빠져나와야하는걸로 알고 있어요. 그렇기에 위 예시로 해주신 코드만 본다면 사실상 group.enter(), group.leave()와 같은 처리가 보이지 않는데 이와 연관이 있지 않을까요??
+즉 해당 구조에서는 전체적인 업무의 시작과 끝에서 만들어둔 그룹을 이용하려면 enter와 leave를 통해 실제적인 사용처리가 있어야할것 같아 보여요.
+그렇다면 원하시던 notify 사용이 문제없을거라 생각합니다🙋🏻
+해당 notify를 정의한 코드 이전에 앞서 말한 업무 처리들이 쭈욱 다 이뤄지게끔 구성하면 원하는 결과를 도출할 수 있을거라 생각해요!
+이와 관련해서 여러분과 동일하다고 생각되는 문제에 대한 레퍼런스를 공유드립니다!
+https://stackoverflow.com/questions/49376157/swift-dispatchgroup-notify-before-task-finish
 ### STEP 3 Debugging
 #### 비동기 처리 시 모든 업무시작이 출력된 후 업무완료가 출력되는 문제  
 |문제가 발생한 출력|정상 출력|
@@ -90,3 +97,4 @@ struct ConsolManager {
 - GCD(Dispatch Queue)
 - Concurrency Programming
 ### STEP 3 Reviews And Update
+[PRlink](https://github.com/yagom-academy/ios-bank-manager/pull/203)
